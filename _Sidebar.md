@@ -1,5 +1,5 @@
 
-## [太阳系与太阳系外的地质学](https://github.com/NirViaje/nirviaje.github.io/wiki/太阳系与太阳系外的地质学-%7C-Geology-in-solar-system-and-beyond)
+## [太阳系及之外的地质学](https://github.com/NirViaje/nirviaje.github.io/wiki/太阳系与太阳系外的地质学-%7C-Geology-in-solar-system-and-beyond)
 
 * Sun
 * Earth
