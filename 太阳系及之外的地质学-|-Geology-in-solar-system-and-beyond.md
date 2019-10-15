@@ -1,6 +1,6 @@
 * Sun
 * Earth
 * Moon
-* Mars
+* [Mars](https://github.com/NirViaje/nirviaje.github.io/wiki/Mars)
 * Jupiter
 * Titan
